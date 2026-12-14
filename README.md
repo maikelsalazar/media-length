@@ -21,23 +21,17 @@ A **media length** is a non-negative duration represented in one of the followin
 
 ## Installation
 
-Media Length is not currently published to a public Maven repository.
-
-To install the current snapshot in your local Maven repository, clone the project and run:
-
-```shell
-./mvnw clean install
-```
-
-Then add the dependency to your project:
+Media Length is available from Maven Central. Add the dependency to your project:
 
 ```xml
 <dependency>
     <groupId>io.github.maikelsalazar</groupId>
     <artifactId>media-length</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
+
+To use the current development snapshot instead, see [Building from source](#building-from-source).
 
 ## Usage
 
@@ -295,7 +289,8 @@ Compile and run the tests:
 ./mvnw clean verify
 ```
 
-Install the snapshot in your local Maven repository:
+Install the snapshot in your local Maven repository. Its version is the one declared in `pom.xml`
+(for example, `0.2.0-SNAPSHOT`):
 
 ```shell
 ./mvnw clean install
