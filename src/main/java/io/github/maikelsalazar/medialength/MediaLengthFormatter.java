@@ -1,6 +1,7 @@
 package io.github.maikelsalazar.medialength;
 
 import java.time.Duration;
+import java.util.Locale;
 
 /**
  * Formats non-negative durations as media-length strings.
@@ -41,6 +42,7 @@ final class MediaLengthFormatter {
 
         if (totalSeconds >= SECONDS_PER_HOUR) {
             return String.format(
+                    Locale.ROOT,
                     "%d:%s:%s",
                     duration.toHours(),
                     exactlyTwoDigits(duration.toMinutesPart()),
@@ -50,6 +52,7 @@ final class MediaLengthFormatter {
 
         if (totalSeconds >= SECONDS_PER_MINUTE) {
             return String.format(
+                    Locale.ROOT,
                     "%d:%s",
                     duration.toMinutesPart(),
                     exactlyTwoDigits(duration.toSecondsPart())
