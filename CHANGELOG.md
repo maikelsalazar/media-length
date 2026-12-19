@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Formatting no longer depends on the default locale: hours and minutes are
+  always written with ASCII digits, so formatted values can be parsed back.
+
 ## [0.1.0] - 2026-08-21
 
 ### Added
